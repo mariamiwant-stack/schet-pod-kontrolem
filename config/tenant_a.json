@@ -1,0 +1,34 @@
+{
+  "tenant_id": "romashka",
+  "display_name": "Ромашка",
+  "credentials": {
+    "mcp_token_ref": "env:MCP_TOKEN"
+  },
+  "terms_days": 30,
+  "reminder_schedule": [
+    7,
+    3,
+    0,
+    -3,
+    -7
+  ],
+  "tone": "formal",
+  "escalation": {
+    "amount_threshold": 150000,
+    "days_overdue": 14
+  },
+  "matching": {
+    "min_confidence": 0.85
+  },
+  "channels": [
+    "telegram_merchant"
+  ],
+  "notify": {
+    "mode": "merchant_relay",
+    "auto_send_to_client": false
+  },
+  "policy": {
+    "unmatched_payment": "manual_review",
+    "expired_invoice": "reissue"
+  }
+}

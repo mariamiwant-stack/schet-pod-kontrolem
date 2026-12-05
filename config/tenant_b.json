@@ -1,0 +1,32 @@
+{
+  "tenant_id": "sfera",
+  "display_name": "Сфера",
+  "credentials": {
+    "mcp_token_ref": "env:MCP_TOKEN_B"
+  },
+  "terms_days": 14,
+  "reminder_schedule": [
+    5,
+    1,
+    -2
+  ],
+  "tone": "friendly",
+  "escalation": {
+    "amount_threshold": 80000,
+    "days_overdue": 7
+  },
+  "matching": {
+    "min_confidence": 0.85
+  },
+  "channels": [
+    "telegram_merchant"
+  ],
+  "notify": {
+    "mode": "merchant_relay",
+    "auto_send_to_client": false
+  },
+  "policy": {
+    "unmatched_payment": "manual_review",
+    "expired_invoice": "reissue"
+  }
+}
